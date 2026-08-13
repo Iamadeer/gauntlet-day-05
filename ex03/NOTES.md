@@ -8,5 +8,5 @@ depend on run order>
 
 
 ## Facade, refuse when: The functions is to be called outside of the Facade
-Instead: <Use normal class decleration>
-Testability cost: <The testing of facade should be done in whole. THe test cae should not be targeted on to each function call from the facade>
+Instead: Use normal class decleration
+Testability cost: The testing of facade should be done in whole. THe test cae should not be targeted on to each function call from the facade
